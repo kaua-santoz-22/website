@@ -11,22 +11,3 @@ function toggleTheme() {
 }
 
 
-
-
-
-
-function login() {
-  const usuario = document.getElementById("usuario").value;
-  const senha = document.getElementById("senha").value;
-  const erro = document.getElementById("erro");
-
-  erro.textContent = ""; // limpa erro anterior
-
-  if (usuario === "pablo" && senha === "1234") {
-    alert("Login realizado com sucesso!");
-    window.location.href = "test.html"; // volta pro seu site
-  } else {
-    erro.textContent = "Usuário ou senha incorretos!";
-  }
-}
-
